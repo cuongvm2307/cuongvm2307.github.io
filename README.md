@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# cuongvm2307.github.io
 
-# Run and deploy your AI Studio app
+Personal homepage — Senior Unity Developer · AI-augmented engineer.
 
-This contains everything you need to run your app locally.
+- Homepage copy (VI/EN), skills, experience, projects: `src/home/content.ts`
+- Homepage layout: `src/home/HomePage.tsx` (hero canvas: `NeuralCanvas.tsx`, agent terminal: `AgentTerminal.tsx`)
+- Policy / Terms page: `/policy` (`src/components/PolicyTermsSection.tsx`)
 
-View your app in AI Studio: https://ai.studio/apps/0b26e6c0-f886-454e-be25-d11ba58101ff
+## Develop
 
-## Run Locally
+```bash
+npm install
+npm run dev        # opens /index.dev.html
+```
 
-**Prerequisites:**  Node.js
+## Publish to GitHub Pages
 
+```bash
+npm run deploy     # builds and writes index.html, policy/index.html and assets/ at the repo root
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Then commit and push to `main`.
